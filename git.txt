@@ -1,0 +1,100 @@
+Ek ropository create krege hm initialize krge kisi folder ke andr jkr ek command run krni hogi (git init) repository create hone pr ek special folder bn jayga ye (asa krne se ek .git nm ka folder create ho jayga) side m third number pr file m chnge nm ka folder m sbhi file hoge hmari or uske sbhi ke smne U(Untrack=>Repository track nhi kr rhi h) likha hoga or agr chnge wale folder ke plus pr click krege to sbhi file stage chnges ke andr cli jaygi or sbbhi file ke agge A(Added=>ab isko track krna h ) likha aa jayga or stage ek --- pr clikc krege to stage se phir chnge ho jayga
+
+Add hm asa bhi kr skte h stage chnges m 
+git add (or sbhi file ka nm likho do ya ek ka)
+or
+git add .(sbhi file ke liye .)(add krne pr color green hoga nhi to red hoga)
+
+Konsi file hmari changing area m h or konsi nhi uske liye use krege 
+git status or git status -s
+
+Commit 
+commit hota jb bhi hm koi apni file m change krte h to hm apni memory ko bta dete h ki iska snapshot rkh lo or iska version store kr lo jb mujhe apne phle version ki jarurat hogi to m uske jaoga staging area jo hota h wo commit se phle hi hota h check krne ke liye sb kuch sy h ke nhi phir uske baad comit krte h
+
+commit ke liye(koi bhi msg ) 
+git commit -m "staring commit" asa krne se sbhi file store ho jaogi or jha hmari file thi whi pe hogi but agr kuch bhi hm unke chnge krege to wo snapshot le lega commit
+
+jis file m chnge krge wo file phir se source control m show hogi phir hmko usko add krke commit krni hogi or asa krne se history create hogi or jo bhi hoga hm apna phele ka dekh skte h or phle hme git add krna hoga tbhi commit hoga
+
+Git commit dekhne ke liye kitne kre h uske liye use krege
+git log
+
+har ek commit ki ek id hoti h previous pe jne ke liye use krege or usse bhr ane ke liye use krege Q
+
+Previous Verison m jne ke liye jb hmara file empty thi
+git checkout or id number previous ka	
+
+Current ke liye
+git check master
+
+
+
+Note -> Jb bhi hm kisi branch ke andr hoge usse (Head Represnt krega )or chahe hm kisi commit m cle jayye uski id se tb bhi ye 
+head m cla jata h 
+
+
+
+Git Lens (Kis commit m kis user ne kis tym kya chnge kia tha ye sb git lens store rkhta h )
+
+
+
+How many branch in a repo
+git branch (sbhi aa jaygi) * ye symbol btayga ki konsi branch m h 
+
+How to create branch
+git branch (about) ye about nm se hmari new branch bn jaygi
+
+how to enter the about branch
+git checkout about (asa krne se about branch m enter ho jayge) 
+
+(master branch m about wala code show nhi hoga)
+
+All commit dekhne ke liye kya krege
+git log --all (shortform m dekhkne keliye ye ) git log --all --oneline
+
+git log --all --oneline --graph(krne se sbhi ke agge star aa jayga)sbkuch ek hi line m chl rha h
+
+How to merge about branch and master branch
+git merge about(jis bhi branch ko krna chahta ho )
+
+
+agr mujhe ye dekhna ho ki konsi branch m konse commit h to isse dekhe
+git log --all --oneline --graph
+
+agr m kisi branch ke andr hu or koi branch create krna chah rha hu to to wo branch jo open hogi usme se hi branch create hogi
+
+Jis bhi branch ke andr hoge  wo thodi moti hogi or jo usse connect hogi wo ptli hogi 
+
+
+ye file dekhati h ki kiske commit kha se kor kise kb alg hue h 
+git log --all --oneline --graph
+
+* 2266817 (HEAD -> about) My name about
+| * 9de028b (master) tanglo charlie
+|/
+* 30a5168 create about.html file (about yha bni or isse agge iske commit h )
+* 7d4e4a7 all some change in html css or javascript
+* 7d45cb8 Margin Body
+* 8ba0f7e Hello Coder
+* 4cf11c8 Add Boilerplate in html
+* 636e1fb initial commit
+
+Branch ko delete krne ke liye command
+git branch --delete (name)
+
+Master ke sath koi km nhi krta bss dusri branch ko lakr merge kr dia jata h
+
+
+Kon kon si file aps m merge uske liye ye h
+git log --oneline --graph --merges
+
+
+Merge krne pr sbhi branch ka code master class m aa jata h 
+
+
+
+Git lens ka graph dekhne ke liye 
+ctlr p
+
+Sbhi chnge dekhne ke liye
+git show(terminal m hi )
